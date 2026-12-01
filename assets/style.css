@@ -153,3 +153,6 @@ a.ext::after{content:"↗";font-size:.75em;margin-left:2px;text-decoration:none;
 }
 @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 @media print{.site-header,.site-footer,.related,.toc,.risk-legend{display:none}body{background:#fff}}
+.fig.photo img{display:block;width:100%;height:auto;border-radius:var(--r);background:var(--soft)}
+.credit{display:block;margin-top:2px;font-size:.76rem;color:#7a7066}
+.credit a{color:inherit}
