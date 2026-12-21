@@ -115,8 +115,17 @@ a.ext::after{content:"↗";font-size:.75em;margin-left:2px;text-decoration:none;
 .hub-note{background:var(--soft);padding:10px 14px;border-radius:10px;color:var(--ink)}
 .related{max-width:1120px;margin:30px auto 40px}
 .more-cat{margin-top:16px;font-weight:600}
-/* ready for future product picks; unused for now */
-.product-box{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--paper);margin:1.2em 0}
+/* product picks (Amazon affiliate links) */
+.product-box{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;background:var(--paper);margin:1.8em 0}
+.prose .product-box h2{font-size:1.3rem;margin:0 0 .3em}
+.product-box .pb-intro{font-size:.88rem;color:var(--muted);margin:0 0 .6em}
+.product-box ul{list-style:none;margin:0;padding:0}
+.product-box li{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.product-box li:first-child{border-top:0}
+.product-box li a{font-weight:700}
+.product-box .pb-note{display:block;font-size:.92rem;color:var(--muted);margin-top:2px}
+.pick{color:var(--muted)}
+.aff-disclosure{font-size:.84rem;color:var(--muted);margin:.2em 0 0}
 
 /* category & pages */
 .cat-head{display:grid;gap:18px;align-items:center;padding:6px 0 22px}
